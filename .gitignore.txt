@@ -1,0 +1,13 @@
+# Ignore Java build folders
+/target/
+/build/
+
+# Ignore compiled class files
+*.class
+
+# Ignore JAR files
+*.jar
+
+# Ignore log files
+*.log
+
